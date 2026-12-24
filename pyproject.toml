@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "frappe-imaging-worklist"
+version = "0.1.0"
+authors = [{name = "Kamyar Naderi"}]
+requires-python = ">=3.10"
+readme = "README.md"
+license = "MIT"
+license-files = ["LICENSE"]
+dependencies = ["frappe-imaging-refs @ https://github.com/kamyarnaderi/frappe-imaging-refs/releases/download/v0.2.0/frappe_imaging_refs-0.2.0-py3-none-any.whl#sha256=80bc1d8332a4b87c17e03d4286fb844873152e5a1d55fc55c8e071a533c66ac1"]
+
+[tool.setuptools]
+packages = ["imaging_worklist"]
+
+[tool.setuptools.package-data]
+imaging_worklist = ["modules.txt"]
